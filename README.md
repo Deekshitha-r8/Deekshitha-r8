@@ -1,149 +1,138 @@
-<div align="center">
+# Deekshitha R.
 
-# Hey, I'm Deekshitha R. 👋
+`computer science student · developer · occasional bug creator`
 
-### Building things. Breaking things. Learning things. Making them better.
+Building, experimenting, and figuring things out one project at a time.
 
-**Software Engineering** &nbsp;·&nbsp; **Full-Stack Development** &nbsp;·&nbsp; **Applied AI** &nbsp;·&nbsp; **Problem Solving**
-
-</div>
+**B.E. Computer Science and Engineering** · Cambridge Institute of Technology · 2028
 
 ```text
-$ whoami
-Computer Science Engineering student, Bengaluru
-$ focus
-Full-stack development | Applied AI | Real-world solutions
-$ status
-Always building something new.
+~/workspace $ ls
+projects/  experiments/  the-one-bug-i'll-fix-later
 ```
 
 ---
 
-## `01` / About me
+## `// what I usually work on`
 
-I’m pursuing a **B.E. in Computer Science and Engineering at Cambridge Institute of Technology, Bengaluru**, with an expected graduation in **2028**. I like turning practical problems into software people can actually use—and learning what it takes to make that software thoughtful, reliable and clear.
-
-Lately, I’ve been exploring **backend engineering, applied AI and intelligent applications**. Hackathons are a favourite kind of deadline: a small team, a real problem, and a lot of learning by building together.
-
-### A little more about my coding journey
-
-- I learn best by taking an idea from a rough sketch to a working, testable project.
-- I’m drawn to the parts behind the interface: APIs, data, workflows and the decisions that keep an app useful.
-- I like exploring AI where it can help with a real task—and being honest about its limits.
-- Collaboration, feedback and a good debugging session are all part of the build.
-
-> **My coding rule:** make it useful, make it understandable, then make it better.
+- Full-stack applications, from interface to database.
+- Backend APIs and the workflows behind them.
+- AI-powered applications, with practical guardrails.
+- Database-driven systems and the data that keeps them useful.
+- New tools and technologies—usually by building something with them.
 
 ---
 
-## `02` / The toolkit
+## `// things I've built`
 
-A working set, not a greatest-hits list. Badges link to their official references.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CareDesk Voice</h3>
+      <p>A multilingual voice desk for hospital appointments, questions, and human handoffs.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>React</code> · <code>TypeScript</code> · <code>PostgreSQL</code></p>
+      <ul>
+        <li>Kannada, Hindi, English, and code-mixed conversation flows.</li>
+        <li>Appointment workflows and live staff handoffs.</li>
+        <li>Deterministic safety checks run before intent handling.</li>
+      </ul>
+      <p><strong>Status:</strong> Prototype; hospital data is simulated.</p>
+      <a href="https://github.com/Deekshitha-r8/caredesk-voice">Open repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Campus Lost &amp; Found</h3>
+      <p>A campus lost-property board that turns a familiar-looking item into a possible match.</p>
+      <p><code>Python</code> · <code>Flask</code> · <code>MySQL</code> · <code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+      <ul>
+        <li>Lost/found reports with multi-image uploads.</li>
+        <li>Color-histogram similarity to surface candidate matches.</li>
+        <li>Messaging and accept/reject/return actions for a match.</li>
+      </ul>
+      <p><strong>Status:</strong> End-to-end report-to-return workflow implemented.</p>
+      <a href="https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching">Open repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Bug Tracker</h3>
+      <p>A shared issue desk for tracking a bug from first report to verified fix.</p>
+      <p><code>JavaScript</code> · <code>Node.js</code> · <code>Express</code> · <code>MySQL</code></p>
+      <ul>
+        <li>Role-based access with JWT authentication.</li>
+        <li>Assignment, priorities, and a multi-step issue status workflow.</li>
+        <li>Comments and a history of issue changes.</li>
+      </ul>
+      <a href="https://github.com/Deekshitha-r8/Bug-Tracker">Open repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>ShoeKart</h3>
+      <p>A small shoe storefront, from browsing the catalog to placing an order.</p>
+      <p><code>PHP</code> · <code>MySQL</code> · <code>HTML</code> · <code>CSS</code> · <code>JavaScript</code></p>
+      <ul>
+        <li>Account registration, login, and session management.</li>
+        <li>Product categories, search, and quantity-aware cart updates.</li>
+        <li>Checkout with shipping details and database-backed orders.</li>
+      </ul>
+      <a href="https://github.com/Deekshitha-r8/Shoekart">Open repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ColdLoop</h3>
+      <p>A cold-chain incident console for tracing a disruption and planning the next move.</p>
+      <p><code>TypeScript</code> · <code>Node.js</code> · <code>Express</code></p>
+      <ul>
+        <li>Evidence-led excursion triage and replacement option checks.</li>
+        <li>Booking verification with re-planning when a carrier cancels.</li>
+        <li>What-if scenarios and a hash-chained audit trail.</li>
+      </ul>
+      <p><strong>Status:</strong> Prototype using synthetic data and mocked integrations.</p>
+      <a href="https://github.com/Deekshitha-r8/ColdLoop">Open repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <p><code>more ideas/</code></p>
+      <p>There's more on the <a href="https://github.com/Deekshitha-r8?tab=repositories">repositories page</a>.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## `// things in my toolbox`
 
 **Languages**  
-[![C](https://img.shields.io/badge/C-6E56CF?style=flat-square)](https://en.cppreference.com/w/c) [![Java](https://img.shields.io/badge/Java-6E56CF?style=flat-square)](https://dev.java/) [![Python](https://img.shields.io/badge/Python-6E56CF?style=flat-square)](https://www.python.org/) [![PHP](https://img.shields.io/badge/PHP-6E56CF?style=flat-square)](https://www.php.net/) [![JavaScript](https://img.shields.io/badge/JavaScript-6E56CF?style=flat-square)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=A8B9CC) ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=ED8B00) ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB) ![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=777BB4) ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
 **Frontend**  
-[![HTML](https://img.shields.io/badge/HTML-3973C6?style=flat-square)](https://developer.mozilla.org/en-US/docs/Web/HTML) [![CSS](https://img.shields.io/badge/CSS-3973C6?style=flat-square)](https://developer.mozilla.org/en-US/docs/Web/CSS) [![JavaScript](https://img.shields.io/badge/JavaScript-3973C6?style=flat-square)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![React](https://img.shields.io/badge/React-3973C6?style=flat-square)](https://react.dev/) [![TypeScript](https://img.shields.io/badge/TypeScript-3973C6?style=flat-square)](https://www.typescriptlang.org/)
+![HTML](https://img.shields.io/badge/HTML-18181B?style=flat-square&logo=html5&logoColor=E34F26) ![CSS](https://img.shields.io/badge/CSS-18181B?style=flat-square&logo=css3&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
 **Backend**  
-[![Node.js](https://img.shields.io/badge/Node.js-168AAD?style=flat-square)](https://nodejs.org/) [![Express](https://img.shields.io/badge/Express-168AAD?style=flat-square)](https://expressjs.com/) [![Flask](https://img.shields.io/badge/Flask-168AAD?style=flat-square)](https://flask.palletsprojects.com/) [![FastAPI](https://img.shields.io/badge/FastAPI-168AAD?style=flat-square)](https://fastapi.tiangolo.com/) [![PHP](https://img.shields.io/badge/PHP-168AAD?style=flat-square)](https://www.php.net/)
+![Node.js](https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Express](https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express&logoColor=FFFFFF) ![Flask](https://img.shields.io/badge/Flask-18181B?style=flat-square&logo=flask&logoColor=FFFFFF) ![PHP](https://img.shields.io/badge/PHP-18181B?style=flat-square&logo=php&logoColor=777BB4)
 
-**Data & tools**  
-[![MySQL](https://img.shields.io/badge/MySQL-6E56CF?style=flat-square)](https://dev.mysql.com/doc/) [![SQLite](https://img.shields.io/badge/SQLite-6E56CF?style=flat-square)](https://www.sqlite.org/docs.html) [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6E56CF?style=flat-square)](https://www.postgresql.org/docs/)  
-[![Git](https://img.shields.io/badge/Git-168AAD?style=flat-square)](https://git-scm.com/doc) [![GitHub](https://img.shields.io/badge/GitHub-168AAD?style=flat-square)](https://docs.github.com/) [![VS%20Code](https://img.shields.io/badge/VS%20Code-168AAD?style=flat-square)](https://code.visualstudio.com/docs) [![XAMPP](https://img.shields.io/badge/XAMPP-168AAD?style=flat-square)](https://www.apachefriends.org/)
+**Databases**  
+![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1) ![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=003B57)
 
----
-
-## `03` / Things I've built
-
-Small portfolio of practical problems, different kinds of engineering. **The details and status below reflect each project's repository documentation.**
-
-### 01 — CareDesk Voice
-
-[![AI / VOICE](https://img.shields.io/badge/AI%20%2F%20VOICE-6E56CF?style=flat-square)](https://github.com/Deekshitha-r8/caredesk-voice) [![PROTOTYPE](https://img.shields.io/badge/PROTOTYPE-3973C6?style=flat-square)](https://github.com/Deekshitha-r8/caredesk-voice)
-
-A voice-first hospital reception prototype for multilingual appointment and information workflows. Its standout engineering idea is a **deterministic safety layer before intent recognition**, with human handoff for cases that need it; the repository states that hospital data is simulated and the prototype is not clinically validated.
-
-`Python` · `FastAPI` · `React` · `TypeScript` · `PostgreSQL`  
-[Explore the repository →](https://github.com/Deekshitha-r8/caredesk-voice)
-
-### 02 — Campus Lost & Found with Image Matching
-
-[![COMPUTER VISION](https://img.shields.io/badge/IMAGE%20MATCHING-3973C6?style=flat-square)](https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching) [![FULL STACK](https://img.shields.io/badge/FULL%20STACK-168AAD?style=flat-square)](https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching)
-
-A campus lost-and-found workflow for reporting items and coordinating their return. The interesting part is its image-similarity matching: **color-histogram comparisons surface possible matches**—they do not verify ownership. The repository documents the report-to-return workflow as implemented.
-
-`Python` · `Flask` · `MySQL` · `HTML` · `CSS` · `JavaScript`  
-[Explore the repository →](https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching)
-
-### 03 — Bug Tracker
-
-[![BACKEND](https://img.shields.io/badge/BACKEND-168AAD?style=flat-square)](https://github.com/Deekshitha-r8/Bug-Tracker) [![FULL STACK](https://img.shields.io/badge/FULL%20STACK-3973C6?style=flat-square)](https://github.com/Deekshitha-r8/Bug-Tracker)
-
-A bug-reporting app that takes issues through assignment and status changes. Role-based access, JWT authentication, comments and a change history make the workflow—not just the form—the technical focus.
-
-`JavaScript` · `Node.js` · `Express` · `MySQL`  
-[Explore the repository →](https://github.com/Deekshitha-r8/Bug-Tracker)
-
-### 04 — ShoeKart
-
-[![FULL STACK](https://img.shields.io/badge/FULL%20STACK-3973C6?style=flat-square)](https://github.com/Deekshitha-r8/Shoekart) [![COMMERCE](https://img.shields.io/badge/COMMERCE-168AAD?style=flat-square)](https://github.com/Deekshitha-r8/Shoekart)
-
-A shoe-store application covering product discovery through checkout. Cart updates, order records and server-side PHP make it a practical exercise in connecting storefront flows to data.
-
-`PHP` · `MySQL` · `HTML` · `CSS` · `JavaScript` · `XAMPP`  
-[Explore the repository →](https://github.com/Deekshitha-r8/Shoekart)
-
-### 05 — ColdLoop
-
-[![SUPPLY CHAIN](https://img.shields.io/badge/SUPPLY%20CHAIN-6E56CF?style=flat-square)](https://github.com/Deekshitha-r8/ColdLoop) [![HACKFEST PROTOTYPE](https://img.shields.io/badge/HACKFEST%20PROTOTYPE-3973C6?style=flat-square)](https://github.com/Deekshitha-r8/ColdLoop)
-
-A cold-chain excursion response prototype: evaluate evidence, hold unsafe stock, compare replacement options and keep a human in the release decision. Its memorable design principle is **“The AI reads and explains. Code decides. A human releases product.”** The demo uses synthetic data and mocked integrations.
-
-`TypeScript` · `Node.js`  
-[Explore the repository →](https://github.com/Deekshitha-r8/ColdLoop)
+**Tools**  
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=FFFFFF) ![VS%20Code](https://img.shields.io/badge/VS%20Code-18181B?style=flat-square&logo=visualstudiocode&logoColor=007ACC) ![XAMPP](https://img.shields.io/badge/XAMPP-18181B?style=flat-square&logo=xampp&logoColor=FB7A24)
 
 ---
 
-## `04` / Currently exploring
+## `// currently exploring`
 
-| Building on | Learning by doing |
-|---|---|
-| **Backend engineering** — APIs, data models and reliable workflows | **Applied AI** — voice interfaces, safety boundaries and useful human handoffs |
-| **Full-stack development** — connecting usable interfaces to real application logic | **Similarity-based discovery** — practical image matching and its limitations |
-| **Team project work** — breaking a big idea into testable pieces | **Resilient workflows** — evidence, audit trails and human review in prototypes |
-
----
-
-## `05` / Build log: hackathons & innovation
-
-A couple of problem-led builds, with the scope kept honest:
-
-| Project | Challenge space | What I worked on |
-|---|---|---|
-| [**CareDesk Voice**](https://github.com/Deekshitha-r8/caredesk-voice) | CODERED'26 · Track 2 — voice-first AI hospital receptionist | Team Infinity Loops built a multilingual receptionist prototype with a deterministic safety layer and human handoff. Simulated hospital data; no real integration or clinical validation. |
-| [**ColdLoop**](https://github.com/Deekshitha-r8/ColdLoop) | SAP Hackfest 2026 · Resilient Supply Chains | A cold-chain excursion response prototype using synthetic data and mocked carrier/ERP integrations, with release decisions reserved for a human. |
+- Building and improving full-stack applications.
+- Finding useful, appropriately-scoped AI integrations.
+- Getting more comfortable with backend systems and databases.
+- Learning by implementing, testing, and occasionally debugging the unexpected.
 
 ---
 
-## `06` / GitHub, in the open
+## `// activity`
 
-No generated scorecards or mystery metrics—just the work itself.
-
-| Find your way | What's there |
-|---|---|
-| [**Profile**](https://github.com/Deekshitha-r8) | Projects, activity and the latest updates |
-| [**Repositories**](https://github.com/Deekshitha-r8?tab=repositories) | Browse the code behind these builds |
-| [**Campus Lost & Found**](https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching) | Matching workflow and implementation notes |
-| [**CareDesk Voice**](https://github.com/Deekshitha-r8/caredesk-voice) | Voice-first prototype and safety design |
+- [Browse my repositories](https://github.com/Deekshitha-r8?tab=repositories)
+- [See my contribution activity](https://github.com/Deekshitha-r8?tab=overview#contributions-calendar)
 
 ---
 
-## `07` / Say hello
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Deekshitha-r8) &nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/deekshitha-r-448bb338b/)
-
-📍 **Bengaluru, India**
-
-*Thanks for stopping by. If you're building something thoughtful, I'd love to hear about it.*
+```js
+while (alive) { keepBuilding(); }
+```
