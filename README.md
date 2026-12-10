@@ -1,108 +1,149 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:123B5D,100:21C7A8&height=190&section=header&text=Deekshitha%20R.&fontSize=48&fontColor=F4F7FB&animation=fadeIn&fontAlignY=36&desc=Building%20useful%20software%20with%20curiosity%20and%20care&descAlignY=58&descSize=16" alt="Deekshitha R. — building useful software with curiosity and care" />
+<img src="./assets/profile-banner.svg" alt="Deekshitha R. — software developer building useful, human-centered products" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=21C7A8&center=true&vCenter=true&width=720&lines=CSE+student+%40+Cambridge+Institute+of+Technology;Full-stack+apps+%7C+AI+%26+data-driven+prototypes;Turning+real-world+problems+into+working+software"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=21C7A8&center=true&vCenter=true&width=720&lines=CSE+student+%40+Cambridge+Institute+of+Technology;Full-stack+apps+%7C+AI+%26+data-driven+prototypes;Turning+real-world+problems+into+working+software" alt="Animated introduction: CSE student, building full-stack and data-driven apps" /></a>
+### Software engineering · applied AI · thoughtful product building
+
+Building practical software at the intersection of full-stack engineering, trustworthy AI, and real-world workflows.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Deekshitha--r8-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Deekshitha-r8)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/deekshitha-r-448bb338b/)
-![Based in Bengaluru](https://img.shields.io/badge/Bengaluru%2C%20India-0B1020?style=flat-square&logo=googlemaps&logoColor=21C7A8)
+![Bengaluru, India](https://img.shields.io/badge/Bengaluru%2C%20India-111827?style=flat-square&logo=googlemaps&logoColor=22D3EE)
 
 </div>
 
 ---
 
-## About me
+## About
 
-I'm a **B.E. Computer Science and Engineering student** at **Cambridge Institute of Technology, Bengaluru**, graduating in **2028**. I enjoy building practical software—from full-stack workflows and dashboards to prototypes that explore AI, image matching, and resilient systems.
+I’m a **B.E. Computer Science and Engineering student at Cambridge Institute of Technology, Bengaluru**, graduating in **2028**. I like turning complex problem statements into clear, testable software—from full-stack applications to AI-assisted workflows with explicit safety boundaries.
 
-I learn by shipping projects, testing ideas, and working through real product constraints. Hackathon-style collaboration and turning a problem statement into a demonstrable solution are a big part of what I enjoy.
+My approach is hands-on: understand the user journey, build the smallest useful system, and document what is implemented, simulated, and still out of scope. I’m especially interested in **backend engineering, applied AI, multilingual interfaces, and dependable product design**.
 
-**What I’m interested in:** full-stack engineering · backend systems · applied AI and data · human-centered tools · dependable software
+## Selected work
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Tech I work with
+### [CareDesk Voice](https://github.com/Deekshitha-r8/caredesk-voice)
+A voice-first hospital receptionist prototype for Kannada, Hindi, English, and code-mixed conversations. Includes appointment workflows, staff handoffs, and a deterministic safety layer that escalates emergencies.
+
+**Python · FastAPI · React · TypeScript · PostgreSQL**  
+*CODERED ’26 · Team Infinity Loops*
+
+> Prototype with simulated hospital data; no real hospital integration or clinical validation is claimed.
+
+</td>
+<td width="50%" valign="top">
+
+### [Campus Lost & Found](https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching)
+A campus lost-and-found workflow for reporting items, finding potential matches, messaging, and coordinating returns. Image matching uses color-histogram similarity to surface candidates—not to verify ownership.
+
+**Python · Flask · MySQL · HTML · CSS · JavaScript**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ColdLoop](https://github.com/Deekshitha-r8/ColdLoop)
+A cold-chain excursion response prototype that evaluates evidence, quarantines unsafe stock, compares replacement options, verifies bookings, and keeps release decisions with a human.
+
+**TypeScript · Node.js**  
+*SAP Hackfest 2026 · Resilient Supply Chains*
+
+> Demonstration uses synthetic data and mocked carrier/ERP integrations.
+
+</td>
+<td width="50%" valign="top">
+
+### [Bug Tracker](https://github.com/Deekshitha-r8/Bug-Tracker)
+A role-based issue tracking app with a bug lifecycle, assignment, comments, searchable filters, JWT authentication, and a change-history trail.
+
+**Node.js · Express · MySQL · JavaScript**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ShoeKart](https://github.com/Deekshitha-r8/Shoekart)
+A PHP and MySQL shoe-store application covering account sessions, product browsing and search, cart quantity management, checkout, and order records.
+
+**PHP · MySQL · HTML · CSS · JavaScript**
+
+</td>
+<td width="50%" valign="top">
+
+### [CanaryMesh](https://github.com/Deekshitha-r8/canarymesh_final_fixed_2)
+A defensive IoT security prototype with documented scope and dataset-backed replay; see its repository documentation for implementation details and limitations.
+
+**Python**
+
+</td>
+</tr>
+</table>
+
+## Technology toolkit
 
 **Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+**Web & backend**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask&logoColor=white)
 
-**Backend & data**  
-![Flask](https://img.shields.io/badge/Flask-222222?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-222222?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+**Data & workflow**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-0B1020?style=flat-square&logo=postman&logoColor=FF6C37)
 
-**Tools & practices**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-0B1020?style=flat-square&logo=postman&logoColor=FF6C37) ![WebSocket](https://img.shields.io/badge/WebSocket-0B1020?style=flat-square) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+*Tools listed reflect technologies used in my public projects; individual repositories document each project’s specific stack.*
 
-*Badges reflect technologies visible in my public projects and profile. Project-specific stacks are listed below.*
+## Currently building & exploring
 
----
+- **CareDesk Voice:** multilingual voice interactions, safe escalation, and honest human handoffs.
+- **Applied AI:** useful matching and assistance with clear verification boundaries.
+- **Reliable backend workflows:** APIs, authentication, audit trails, and careful data handling.
+- **Human-centered software:** making complex workflows understandable and accessible.
 
-## Selected projects
+## Hackathons & innovation
 
-| Project | What I built | Stack / status |
-| --- | --- | --- |
-| **[ColdLoop](https://github.com/Deekshitha-r8/ColdLoop)** · [README](https://github.com/Deekshitha-r8/ColdLoop#readme) | SAP Hackfest 2026 resilient-supply-chain prototype: responds to simulated pharma cold-chain excursions with evidence-based triage, replacement planning, audit trails, and human approval gates. Includes trust/attack scenario suites; data and external systems are explicitly simulated. | TypeScript · agentic workflow · safety & audit · **Hackfest prototype** |
-| **[CanaryMesh](https://github.com/Deekshitha-r8/canarymesh_final_fixed_2)** · [README](https://github.com/Deekshitha-r8/canarymesh_final_fixed_2/blob/main/canarymesh_final/README.md) | Defensive industrial-IoT security operations prototype using labeled ToN-IoT data replay, anomaly/risk scoring, MQTT events, a live dashboard, and a controlled quarantine/recovery flow. The README documents what is simulated and what is not production-ready. | Python · React · JavaScript · SQLite · MQTT · WebSocket · **Prototype** |
-| **[Campus Lost & Found with Image Matching](https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching)** · [README](https://github.com/Deekshitha-r8/Campus-Lost-Found-with-Image-Matching#readme) | Campus lost/found workflow from reports to possible matches, messaging, return actions, and admin review. The README describes image similarity as a color-histogram score—not a pretrained model—and lists its limitations. | Flask · Python · MySQL · HTML/CSS/JavaScript · pytest · **End-to-end workflow implemented** |
-| **[Bug Tracker](https://github.com/Deekshitha-r8/Bug-Tracker)** · [README](https://github.com/Deekshitha-r8/Bug-Tracker#readme) | Team-oriented issue management with role-based access, JWT authentication, priority/status workflow, comments, audit history, filters, and dashboard analytics. | Node.js · Express · MySQL · JavaScript · **Portfolio project** |
-| **[ShoeKart](https://github.com/Deekshitha-r8/Shoekart)** · [README](https://github.com/Deekshitha-r8/Shoekart#readme) | Shoe-store flow covering accounts, catalog search, cart and quantity management, checkout calculations, and order storage. | PHP · MySQL · HTML · CSS · JavaScript · **Web app** |
-| **[JobTrackr](https://github.com/Deekshitha-r8/Job-tracker)** · [README](https://github.com/Deekshitha-r8/Job-tracker#readme) | Internship application tracker with status filters, search, notes, and a summary dashboard. | Flask · Python · SQLite · HTML/CSS/JavaScript · **Web app** |
+- **SAP Hackfest 2026 — ColdLoop:** explored resilient cold-chain response, evidence-backed planning, verification, auditability, and human approval.
+- **CODERED ’26 — CareDesk Voice:** developed a multilingual hospital receptionist prototype with Team Infinity Loops and a deterministic safety decision layer.
 
-### Also exploring
-
-**[CareDesk Voice](https://github.com/Deekshitha-r8/caredesk-voice)** is a newly created repository for a voice-first hospital assistant concept. The repository currently has no published source files, so implementation details and capabilities are intentionally not claimed here.
-
----
-
-## Hackathon & project work
-
-- **SAP Hackfest 2026 — ColdLoop:** explored resilient cold-chain response, explainable evidence, verification, auditability, and human-in-the-loop release decisions. Its repository clearly separates working prototype logic from simulated integrations and data.
-- **CanaryMesh:** defensive IoT security prototype with dataset-backed replay and documented boundaries; it is not presented as a production monitoring system.
-
-I’m keeping this section grounded in public project documentation; I haven’t added unverified awards, certifications, or rankings.
+These are project prototypes; their READMEs describe simulated data, limitations, and what is not yet integrated.
 
 ---
 
 ## GitHub activity
 
-These cards are generated live from my public GitHub account; they may take a moment to load. Contribution activity can include private work only when GitHub makes it available to the selected service.
+A live snapshot of public GitHub activity. Contribution totals are omitted here rather than guessing: profile totals may depend on GitHub’s visibility rules, and third-party cards can be rate-limited. The cards use the correct account name and dark palette; if a provider is temporarily unavailable, use the direct links below.
 
 <div align="center">
 
-<a href="https://github.com/anuraghazra/github-readme-stats"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Deekshitha-r8&show_icons=true&hide_border=true&bg_color=0B1020&title_color=21C7A8&icon_color=21C7A8&text_color=E6EDF3&include_all_commits=true" alt="GitHub profile statistics for Deekshitha-r8" /></a>
-<a href="https://github.com/anuraghazra/github-readme-stats"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deekshitha-r8&layout=compact&hide_border=true&bg_color=0B1020&title_color=21C7A8&text_color=E6EDF3&langs_count=8" alt="Most-used languages in public repositories" /></a>
+<img src="https://github-readme-stats.vercel.app/api?username=Deekshitha-r8&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=C9D1D9&amp;icon_color=22D3EE&amp;include_all_commits=true" alt="GitHub profile statistics for Deekshitha-r8" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deekshitha-r8&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=C9D1D9&amp;langs_count=8" alt="Most-used languages in public repositories for Deekshitha-r8" height="170" />
 
-<a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=Deekshitha-r8&hide_border=true&background=0B1020&ring=21C7A8&fire=F97316&currStreakLabel=21C7A8&sideLabels=E6EDF3&dates=94A3B8&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub contribution streak statistics" /></a>
+<img src="https://streak-stats.demolab.com?user=Deekshitha-r8&amp;hide_border=true&amp;background=0D1117&amp;ring=A78BFA&amp;fire=22D3EE&amp;currStreakLabel=22D3EE&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="Current and longest GitHub contribution streak for Deekshitha-r8" />
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Deekshitha-r8&bg_color=0B1020&color=E6EDF3&line=21C7A8&point=F97316&area=true&hide_border=true" alt="Contribution activity graph" /></a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Deekshitha-r8&amp;bg_color=0D1117&amp;color=C9D1D9&amp;line=22D3EE&amp;point=A78BFA&amp;area=true&amp;hide_border=true" alt="Contribution activity graph for Deekshitha-r8" width="100%" />
+
+<img src="./assets/snake.svg" alt="Contribution-grid snake; generated from real GitHub contribution data by this repository's scheduled workflow" width="100%" />
 
 </div>
 
----
-
-## Currently exploring
-
-- **Voice-first and multilingual interfaces** through the CareDesk Voice project concept.
-- **Applied AI and image similarity**—including practical matching approaches and being clear about their limits.
-- **Reliable backend workflows:** APIs, authentication, auditability, and data handling.
-- **Trustworthy automation:** verification, explicit policy checks, and human approval for consequential actions.
+**Direct card links:** [GitHub statistics](https://github-readme-stats.vercel.app/api?username=Deekshitha-r8&show_icons=true&theme=github_dark) · [Most-used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Deekshitha-r8&layout=compact&theme=github_dark) · [Contribution streak](https://streak-stats.demolab.com?user=Deekshitha-r8) · [Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Deekshitha-r8)
 
 ---
 
-## Let’s connect
+## Connect
 
-I’m happy to connect about software projects, hackathons, collaboration, and learning together.
+I’m glad to connect about software projects, hackathons, collaboration, and learning together.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deekshitha-r8)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/deekshitha-r-448bb338b/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deekshitha-r8)
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Deekshitha-r8&label=Profile%20views&color=21C7A8&style=flat-square" alt="Profile view counter" />
-
-<sub>Made with curiosity, iteration, and a bias toward useful software.</sub>
+<sub>Designed and built with curiosity, iteration, and a bias toward useful software.</sub>
 
 </div>
